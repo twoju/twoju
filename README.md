@@ -1,7 +1,7 @@
 ### 안녕하세요 반갑습니다 👋
 
-💾 Portfolio
-#### <a href="portfolio_non.pdf" target="_blank">2024 포트폴리오 pdf</a>
+<!--💾 Portfolio
+#### <a href="portfolio_non.pdf" target="_blank">2024 포트폴리오 pdf</a>-->
 
 #### 📚 Tools
 ###### 💻 Programming
@@ -27,7 +27,6 @@
 <a href="..." target="_blank"><img src="https://img.shields.io/badge/cinema4d-011A6A?style=flat&logo=cinema4d&logoColor=ffffff"/></a>
 
 [![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=twoju)](https://solved.ac/twoju)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=twoju&langs_count=6&layout=compact)](https://github.com/twoju/github-readme-stats)
 
 <!--
 **twoju/twoju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
